@@ -24,7 +24,7 @@
 
 ## トップページの編集
 
-[Jkeyll](http://jekyllrb.com/) によって Github Page として管理されています。```git@github.com:nseg-jp/w.git```するなり、GitHub の編集機能を使って内容を編集することが可能です。
+[Jkeyll](http://jekyllrb.com/) によって Github Page として管理されています。```git clone git@github.com:nseg-jp/w.git```するなり、GitHub の編集機能を使って内容を編集することが可能です。
 
 ## トップページのスライドショー
 
