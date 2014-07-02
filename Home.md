@@ -24,7 +24,7 @@
 
 アイディア
 -----------------------------------------
-* [NSEG 勉強会でやりたいこと・やってほしいこと](http://www.google.com/moderator/?hl=ja#15/e=2fe5f&t=2fe5f.40)
+* [NSEG 勉強会でやりたいこと・やってほしいこと](http://www.google.com/moderator/?hl=ja#15/e=2fe5f&t=2fe5f.40) (投稿・投票可)
 * [運営に関するIssue](https://github.com/nseg-jp/committee/issues)
 
 運営手引き
