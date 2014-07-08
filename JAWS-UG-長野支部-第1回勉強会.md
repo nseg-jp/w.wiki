@@ -1,6 +1,4 @@
-## JAWS-UG 長野支部 第 1 回勉強会
-
-### 開催概要
+## 開催概要
 
 [JAWS-UG](http://jaws-ug.jp/) (AWS User Group-Japan)長野支部主催の AWS 勉強会です。告知・集客の便宜のため、NSEG 勉強会の分科会としての開催となります。
 
@@ -36,7 +34,7 @@ http://kokucheese.com/event/index/188791/
 
 * [suno](http://twitter.com/suno88)
 
-### Tweet のまとめ
+## Tweet のまとめ
 
 [JAWS-UG 長野支部 第1回勉強会 #jawsug #nseg - Togetterまとめ](http://togetter.com/li/689386)
 
