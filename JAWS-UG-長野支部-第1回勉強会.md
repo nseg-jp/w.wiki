@@ -24,7 +24,7 @@
 
 ### 参加者受付
 
-参加・発表ご希望の方は、参加者受付ページより申し込みをお願いします。
+参加・発表ご希望の方は、参加者受付ページより申し込みをお願いします。  
 http://kokucheese.com/event/index/188791/
 
 * [Twitter #jawsug ハッシュタグ](https://twitter.com/search?f=realtime&q=%23jawsug)
