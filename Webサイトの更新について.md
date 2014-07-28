@@ -29,3 +29,8 @@
 ## トップページのスライドショー
 
 Flickr から「NSEG」タグのついている写真を引っ張ってきてランダム表示しています。ただし、Twitter 等の状況をみていると、「NSEG」という言葉は我々以外が使うこともあるようなので、[Flickr の NSEG グループ](http://www.flickr.com/groups/nseg)の写真のみを今後対象とするかもしれません。
+
+## トップページのデザイン変更
+
+Web デザインの得意な方に作ってもらえると嬉しいです。モックアップを [ML](https://groups.google.com/d/forum/n_seg) とか [Twitter](http://twitter.com/hashtag/nseg)とか [Facebook グループ](https://www.facebook.com/groups/125694664166084/)とかに提案してください。  
+できれば GitHub 組み込みの Jkeyll で管理できるのを続けてもらえると良いと思います。
