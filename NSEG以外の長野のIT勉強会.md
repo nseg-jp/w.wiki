@@ -2,6 +2,7 @@ NSEG 以外の長野県内で行われている勉強会とその運営グルー
 
 * [信州ソフトウェアサポーターズグループ　SSS(G)](http://www.sssg.org/)
 * [十勇士クラブ](http://www.white.umic.jp/jyc/)
+* [セキュそば](http://secusoba.info/)
 * [id=Nagano](http://idnagano.net/)
 * [信州OSS推進協議会](http://sip.shiojiri.com)
 * [GDG信州](https://sites.google.com/site/gdgshinshu/)
