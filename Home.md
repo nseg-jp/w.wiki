@@ -1,7 +1,7 @@
 最新の勉強会
 ---------
 
-* [[第55回勉強会]] [JAZUG4周年記念！ どこよりも雲に近い長野でするクラウドの話](http://azure-shinano.doorkeeper.jp/events/14790) (2014年9月27日、ギークラボ長野)
+* [[第55回勉強会]] [JAZUG4周年記念！ どこよりも雲に近い長野でするクラウドの話 feat. NSEG](http://azure-shinano.doorkeeper.jp/events/14790) (2014年9月27日、ギークラボ長野)
 
 過去の勉強会
 ----------
