@@ -10,5 +10,5 @@ NSEG 以外の長野県内で行われている勉強会とその運営グルー
 * [WordBench 長野](http://wordbench.org/groups/nagano/)
 * [GEEKLAB. NAGANO](http://geeklab-nagano.com/)
 * [JAWS-UG長野支部](http://jaws-ug.jp/bc/nagano/)
-* [長野デベロッパーズコミュニティ](http://nadeconagano.blog.fc2.com/)
+* [長野デベロッパーズコミュニティ](http://nadeco-nagano.org/)
 * [Python mini hack-a-thon 夏山/雪山合宿](http://www.python.jp/category/events.html)
