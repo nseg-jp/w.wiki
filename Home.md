@@ -38,6 +38,7 @@
 ----------
 * [[メイン幹事]] (3 ヶ月任期)
 * [[会計担当]] (6 ヶ月任期)
+    * [会計報告](https://docs.google.com/spreadsheet/pub?key=0Alt7_lXjTqkydDdOYXprQTFWRkdvTDdHRmRWWVdiY1E&gid=0)
 * [[主催者手引き]]
 * [[Webサイトの更新について]]
 
