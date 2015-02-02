@@ -14,7 +14,7 @@
 
 ## Wiki の編集
 
-[Wiki](https://github.com/nseg-jp/w/wiki) は現在　GitHub のアカウントを持っていればだれでも編集可能ですが、将来的に NSEG Organization のメンバーのみ編集可能とする場合があります。
+[Wiki](https://github.com/nseg-jp/w/wiki) は現在　NSEG Organization のメンバーのみ編集可能なようです。
 
 基本的には Markdown で記述してください。
 
