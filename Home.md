@@ -22,8 +22,9 @@
 * [[Git勉強会]] (随時、長野市もんぜんぷら座)
 * [[長野開発オフ]] (随時、各地)
 
-アイディア
+運営アイディア・相談
 -----------------------------------------
+* [Gitter](https://gitter.im/nseg-jp) (チャット)
 * [運営に関するIssue](https://github.com/nseg-jp/committee/issues)
 
 運営手引き
