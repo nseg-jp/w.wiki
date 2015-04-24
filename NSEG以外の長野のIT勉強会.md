@@ -12,5 +12,4 @@ NSEG 以外の長野県内で行われている勉強会とその運営グルー
 * [JAWS-UG長野支部](http://jaws-ug.jp/bc/nagano/)
 * [Azureしなの：JAZUG信州](https://www.facebook.com/groups/jazug.shinshu/)
 * [長野デベロッパーズコミュニティ](http://nadeco-nagano.org/)
-* [Python mini hack-a-thon 夏山/雪山合宿](http://www.python.jp/category/events.html)
 * [MT長野](https://www.facebook.com/MovableTypeNagano)
