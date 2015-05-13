@@ -2,6 +2,7 @@
 ---------
 * [[今後の勉強会]]
 * [[第63回勉強会]] (2015年5月23日、[Azureしなの松本初上陸！　Azure勉強会in松本 feat. NSEG](https://azure-shinano.doorkeeper.jp/events/23990))
+* [[データベース実践入門読書会]]（随時、GEEKLAB.NAGANO）
 
 過去の勉強会
 ----------
