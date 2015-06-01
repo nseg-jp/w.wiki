@@ -1,11 +1,12 @@
 最新の勉強会
 ---------
 * [[今後の勉強会]]
-* [[第63回勉強会]] (2015年5月23日、[Azureしなの松本初上陸！　Azure勉強会in松本 feat. NSEG](https://azure-shinano.doorkeeper.jp/events/23990))
+* [[第64回勉強会]] (2015年6月27日、[JAZUG信州1周年記念！Azure勉強会 feat. NSEG](https://azure-shinano.doorkeeper.jp/events/26171))
 * [[データベース実践入門読書会]]（随時、GEEKLAB.NAGANO）
 
 過去の勉強会
 ----------
+* [[第63回勉強会]] (2015年5月23日、[Azureしなの松本初上陸！　Azure勉強会in松本 feat. NSEG](https://azure-shinano.doorkeeper.jp/events/23990))
 * [[第62回勉強会 アジャイルジャパン2015 サテライト長野]] (2015年4月25日、(株)ケイケンシステム 3F 研修室)
 * [[第61回勉強会]] (2015年3月21日、白馬のペンション ブルーマウント)
 * [[第60回勉強会]] (2015年2月21日、GEEKLAB.NAGANO)
