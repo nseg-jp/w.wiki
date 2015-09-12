@@ -1,7 +1,7 @@
 最新の勉強会
 ---------
 
-* 第67回勉強会 (2015年9月13日、[[JAWS-UG 長野支部 勉強会 #3 feat. NSEG]] (株)ケイケンシステム 3F 研修室) <http://kokucheese.com/event/index/332704/>
+* 第67回勉強会 (2015年9月12日、[[JAWS-UG 長野支部 勉強会 #3 feat. NSEG]] (株)ケイケンシステム 3F 研修室) <http://kokucheese.com/event/index/332704/>
 * [[データベース実践入門読書会]]（随時、GEEKLAB.NAGANO）
 * [[今後の勉強会]]
 
