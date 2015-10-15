@@ -1,13 +1,14 @@
 最新の勉強会
 ---------
 
-* 第67回勉強会 (2015年9月12日、[[JAWS-UG 長野支部 勉強会 #3 feat. NSEG]] (株)ケイケンシステム 3F 研修室) <http://kokucheese.com/event/index/332704/>
+* 第68回勉強会 (2015年10月25日、ギークハウスもくもく会@GEEKLAB.NAGANO feat. NSEG) <https://glnagano.doorkeeper.jp/events/32600>
 * [[データベース実践入門読書会]]（随時、GEEKLAB.NAGANO）
 * [[今後の勉強会]]
 
 過去の勉強会
 ----------
 
+* 第67回勉強会 (2015年9月12日、[[JAWS-UG 長野支部 勉強会 #3 feat. NSEG]] (株)ケイケンシステム 3F 研修室) <http://kokucheese.com/event/index/332704/>
 * 第66回勉強会 (2015年8月22日、(株)ケイケンシステム 3F 研修室) <https://nseg.doorkeeper.jp/events/29836>
 * 第65回勉強会 (2015年7月26日、もんぜんぷら座 303会議室) <https://nseg.doorkeeper.jp/events/28662>
 * 第64回勉強会 (2015年6月27日、[JAZUG信州1周年記念！Azure勉強会 feat. NSEG](https://azure-shinano.doorkeeper.jp/events/26171))
