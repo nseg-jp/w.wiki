@@ -1,3 +1,7 @@
+執筆者募集中！NSEGアドベントカレンダー
+---------
+[NSEG Advent Calendar 2015](http://www.adventar.org/calendars/808)
+
 最新の勉強会
 ---------
 
