@@ -1,4 +1,4 @@
-執筆者募集中！NSEGアドベントカレンダー
+2015年NSEGアドベントカレンダー
 ---------
 [NSEG Advent Calendar 2015](http://www.adventar.org/calendars/808)
 
