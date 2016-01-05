@@ -1,7 +1,7 @@
 ###テキスト
 * Webを支える技術 著：山本 陽平
 * 参考リンク http://www.amazon.co.jp/dp/4774142042
-* 電子書籍はないっぽいです
+* 電子書籍 https://gihyo.jp/dp/ebook/2014/978-4-7741-7074-9
 
 ###すすめ方
 * 二週に一度の[GEEKLAB.NAGANO](http://geeklab-nagano.com)のもくもく会の時間を使う
