@@ -1,7 +1,3 @@
-2015年NSEGアドベントカレンダー
----------
-[NSEG Advent Calendar 2015](http://www.adventar.org/calendars/808)
-
 最新の勉強会
 ---------
 
@@ -58,3 +54,4 @@
 * [[備品]]
 * [[NSEG以外の長野のIT勉強会]]
 * [[第17回北海道開発オフ参加報告]]
+* [NSEG Advent Calendar 2015](http://www.adventar.org/calendars/808)
