@@ -13,3 +13,5 @@ NSEG 以外の長野県内で行われている勉強会とその運営グルー
 * [Azureしなの：JAZUG信州](https://www.facebook.com/groups/jazug.shinshu/)
 * [長野デベロッパーズコミュニティ](http://nadeco-nagano.org/)
 * [MT長野](https://www.facebook.com/MovableTypeNagano)
+* [Knower(s)](http://knowers.jp/)
+* [myDesk](http://www.mydesk.fm/)
