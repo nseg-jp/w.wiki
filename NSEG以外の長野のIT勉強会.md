@@ -15,3 +15,4 @@ NSEG 以外の長野県内で行われている勉強会とその運営グルー
 * [MT長野](https://www.facebook.com/MovableTypeNagano)
 * [Knower(s)](http://knowers.jp/)
 * [myDesk](http://www.mydesk.fm/)
+* [上田IT勉強会](http://ueda.peatix.com/view)
