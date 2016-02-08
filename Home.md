@@ -1,7 +1,7 @@
 最新の勉強会
 ---------
 
-* 第73回勉強会「Open Data Day 2016 feat NSEG. in GEEKLAB. NAGANNO」(2016年3月5日、GEEKLAB. NAGANO) 
+* 第73回勉強会「Open Data Day 2016 feat NSEG. in GEEKLAB. NAGANO」(2016年3月5日、GEEKLAB. NAGANO) 
 * [[第72回勉強会]] (2016年2月20日、(株)ケイケンシステム 3F 研修室) 
 * [[Webを支える技術読書会]]（随時、GEEKLAB.NAGANO）
 * [[今後の勉強会]]
