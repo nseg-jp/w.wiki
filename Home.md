@@ -1,13 +1,14 @@
 最新の勉強会
 ---------
 
+* ４月定例勉強会(仮称) (2016年4月23日、千曲市のどこか)
 * 第73回勉強会「[Open Data Day 2016 feat NSEG. in GEEKLAB. NAGANO](https://glnagano.doorkeeper.jp/events/39225)」(2016年3月5日、GEEKLAB. NAGANO) 
-* [[第72回勉強会]] (2016年2月20日、GEEKLAB.NAGANO) 
 * [[Webを支える技術読書会]]（随時、GEEKLAB.NAGANO）
 * [[今後の勉強会]]
 
 過去の勉強会
 ----------
+* [[第72回勉強会]] (2016年2月20日、GEEKLAB.NAGANO) 
 * [第71回勉強会](http://kokucheese.com/event/index/370360/) (2016年1月23日、(株)ケイケンシステム 3F 研修室)
 
 ### 昨年以前の勉強会
