@@ -1,7 +1,7 @@
 最新の勉強会
 ---------
 
-* [[2016年４月定例勉強会]] (2016年4月23日、アルゴット戸倉)
+* [[2016年04月定例勉強会]] (2016年4月23日、アルゴット戸倉)
 * 第73回勉強会「[Open Data Day 2016 feat NSEG. in GEEKLAB. NAGANO](https://glnagano.doorkeeper.jp/events/39225)」(2016年3月5日、GEEKLAB. NAGANO) 
 * [[Webを支える技術読書会]]（随時、GEEKLAB.NAGANO）
 * [[今後の勉強会]]
