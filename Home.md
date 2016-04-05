@@ -41,6 +41,7 @@
     * [会計報告](https://docs.google.com/spreadsheet/pub?key=0Alt7_lXjTqkydDdOYXprQTFWRkdvTDdHRmRWWVdiY1E&gid=0)
 * [[主催者手引き]]
 * [[Webサイトの更新について]]
+* [[公式プロジェクト運営の手引き]]
 
 その他
 ------
