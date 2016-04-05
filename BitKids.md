@@ -9,7 +9,7 @@
     * https://github.com/BitKids/BitKidsServer
     * https://github.com/BitKids/BitKidsElectron
 
-「参加」という形でなくてもいいので、気軽にコメントをもらえると嬉しいです。
+「参加」というほど構えた形でなくてもいいので、気軽にコメントをもらえると嬉しいです。
 
 ## NSEG の関わり
 
