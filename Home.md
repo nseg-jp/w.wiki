@@ -1,6 +1,7 @@
 最新の公式プロジェクト
 ------------------
 * [[BitKids]] 子供向けプログラミングQ&Aサービス
+* 【バトラー募集中】[第1回 NSEG ビブリオバトル](https://github.com/nseg-jp/bibliobattle/wiki/Battle001)
 
 最新の勉強会
 ---------
