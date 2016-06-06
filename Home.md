@@ -5,13 +5,13 @@
 
 最新の勉強会
 ---------
-* [[2016年05月定例勉強会]] (2016年5月28日、ケイケンシステム)
 * [Agile Japan 2016 サテライト＜長野＞](https://nseg.doorkeeper.jp/events/45278) (2016年6月11日、ケイケンシステム)
 * [[Webを支える技術読書会]]（随時、GEEKLAB.NAGANO）
 * [[今後の勉強会]]
 
 過去の勉強会
 ----------
+* [[2016年05月定例勉強会]] (2016年5月28日、ケイケンシステム)
 * [[2016年04月定例勉強会]] (2016年4月23日、アルゴット戸倉)
 * 第73回勉強会「[Open Data Day 2016 feat NSEG. in GEEKLAB. NAGANO](https://glnagano.doorkeeper.jp/events/39225)」(2016年3月5日、GEEKLAB. NAGANO) 
 * [[第72回勉強会]] (2016年2月20日、GEEKLAB.NAGANO) 
