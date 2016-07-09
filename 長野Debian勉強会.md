@@ -4,7 +4,9 @@
 概要
 ----
 Debianや、UbuntuなどのDebian派生ディストリビューションについて、語り合いましょう。
+今後不定期に開催していきたいです。
 
+やりたいこと、知りたいことがあれば、 https://github.com/nseg-jp/naganodebian の issue に追加していってください。
 
 開催情報
 --------------
