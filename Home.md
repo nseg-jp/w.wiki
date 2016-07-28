@@ -6,7 +6,7 @@
 最新の勉強会
 ---------
 * 第1回[[長野Debian勉強会]] (NSEG77) (2016年7月30日、ケイケンシステム)
-* [Agile Japan 2016 サテライト＜長野＞ (NSEG76)](https://nseg.doorkeeper.jp/events/45278) (2016年6月11日、ケイケンシステム)
+* [[第76回勉強会]] [Agile Japan 2016 サテライト＜長野＞](https://nseg.doorkeeper.jp/events/45278) (2016年6月11日、ケイケンシステム)
 * [[Webを支える技術読書会]]（随時、GEEKLAB.NAGANO）
 * [[今後の勉強会]]
 
