@@ -6,7 +6,7 @@
 最新の勉強会
 ---------
 * [Fab古民家プレオープン見学会参加](http://fabkominka.pigmal.com/) (2016年9月17日、Fab古民家)
-* [[Webを支える技術読書会]]（随時、GEEKLAB.NAGANO）
+* [[SQLアンチパターン読書会]]（随時、GEEKLAB.NAGANO）
 * [[今後の勉強会]]
 
 過去の勉強会
