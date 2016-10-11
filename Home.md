@@ -1,11 +1,11 @@
 最新の公式プロジェクト
 ------------------
-* [NEG@Fab古民家](http://nseg.connpass.com/event/42188/) (2016年10月22日、 Fab古民家)
 * [[BitKids]] 子供向けプログラミングQ&Aサービス
 * 【バトラー募集中】[第1回 NSEG ビブリオバトル](https://github.com/nseg-jp/bibliobattle/wiki/Battle001)
 
 最新の勉強会
 ---------
+* [NEG@Fab古民家](http://nseg.connpass.com/event/42188/) (2016年10月22日、 Fab古民家)
 * [[SQLアンチパターン読書会]]（随時、GEEKLAB.NAGANO）
 * [[今後の勉強会]]
 
