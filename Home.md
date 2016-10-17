@@ -6,6 +6,7 @@
 最新の勉強会
 ---------
 * [NEG@Fab古民家](http://nseg.connpass.com/event/42188/) (2016年10月22日、 Fab古民家)
+* [JXUGC #19 Xamarin ハンズオン 長野大会 featuring #nseg](http://jxug.connpass.com/event/42187/) (2016年11月19日、 GEEKLAB.NAGANO)
 * [[SQLアンチパターン読書会]]（随時、GEEKLAB.NAGANO）
 * [[今後の勉強会]]
 
