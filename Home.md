@@ -4,6 +4,7 @@
 
 最新の勉強会
 ---------
+* [Open Data Day 2017 in GEEKLAB.NAGANO feat.NSEG](https://glnagano.connpass.com/event/51644/) (2017年3月4日、GEEKLAB.NAGANO)
 * [[SQLアンチパターン読書会]]（随時、GEEKLAB.NAGANO）
 * [[今後の勉強会]]
 
