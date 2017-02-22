@@ -51,4 +51,4 @@
 * [[NSEG以外の長野のIT勉強会]]
 * [[第17回北海道開発オフ参加報告]]
 * [NSEG Advent Calendar 2015](http://www.adventar.org/calendars/808)
-* 【バトラー募集中】[第1回 NSEG ビブリオバトル](https://github.com/nseg-jp/bibliobattle/wiki/Battle001)
+* [第1回 NSEG ビブリオバトル](https://github.com/nseg-jp/bibliobattle/wiki/Battle001) (企画倒れ)
