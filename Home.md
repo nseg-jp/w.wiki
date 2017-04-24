@@ -4,7 +4,7 @@
 
 最新の勉強会
 ---------
-* [MySQLユーザ会会 in 長野 2017](https://nseg.connpass.com/event/54992/)（2017年5月13日）
+* [MySQLユーザ会会 in 長野 2017 feat.NSEG #87](https://nseg.connpass.com/event/54992/)（2017年5月13日）
 * [[SQLアンチパターン読書会]]（随時、GEEKLAB.NAGANO）
 * [[今後の勉強会]]
 
