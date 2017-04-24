@@ -4,12 +4,14 @@
 
 最新の勉強会
 ---------
-* [Open Data Day 2017 in GEEKLAB.NAGANO feat.NSEG](https://glnagano.connpass.com/event/51644/) (2017年3月4日、GEEKLAB.NAGANO)
+* [MySQLユーザ会会 in 長野 2017](https://nseg.connpass.com/event/54992/)（2017年5月13日）
 * [[SQLアンチパターン読書会]]（随時、GEEKLAB.NAGANO）
 * [[今後の勉強会]]
 
 過去の勉強会
 ----------
+* [オープンハードカンファレンス2017 Nagano feat.NSEG #86](http://oshwc.project2108.com/event/oshwc-2017-nagano/)（2017年4月22日）
+* [Open Data Day 2017 in GEEKLAB.NAGANO feat.NSEG #85](https://glnagano.connpass.com/event/51644/) (2017年3月4日、GEEKLAB.NAGANO)
 * NSEG #84 IT 技術者の健康 (記録なし) (2017年2月18日、もんぜんぷら座)
 * [NSEG #83 もくもく会](https://nseg.connpass.com/event/49143/) (2017年1月21日、GEEKLAB.NAGANO)
 
