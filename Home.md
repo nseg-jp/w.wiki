@@ -4,6 +4,7 @@
 
 最新の勉強会
 ---------
+* [長野ディープラーニングハンズオン](https://glnagano.connpass.com/event/53475/) (2017/5/20, 5/27)
 * [MySQLユーザ会会 in 長野 2017 feat.NSEG #87](https://nseg.connpass.com/event/54992/)（2017年5月13日）
 * [[SQLアンチパターン読書会]]（随時、GEEKLAB.NAGANO）
 * [[今後の勉強会]]
