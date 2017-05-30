@@ -9,7 +9,7 @@
 
 過去の勉強会
 ----------
-* [長野ディープラーニングハンズオン](https://glnagano.connpass.com/event/53475/) (2017/5/20, 5/27)
+* [長野ディープラーニングハンズオン #88](https://glnagano.connpass.com/event/53475/) (2017/5/20, 5/27)
 * [MySQLユーザ会会 in 長野 2017 feat.NSEG #87](https://nseg.connpass.com/event/54992/)（2017年5月13日）
 * [オープンハードカンファレンス2017 Nagano feat.NSEG #86](http://oshwc.project2108.com/event/oshwc-2017-nagano/)（2017年4月22日）
 * [Open Data Day 2017 in GEEKLAB.NAGANO feat.NSEG #85](https://glnagano.connpass.com/event/51644/) (2017年3月4日、GEEKLAB.NAGANO)
