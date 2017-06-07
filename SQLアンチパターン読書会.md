@@ -11,7 +11,7 @@
 
 ### 第12回
 * 2017.06.21 18:30〜
-* 募集ページ：https://nseg.connpass.com/event/58210/
+* 募集ページ：https://nseg.connpass.com/event/59359/
 * 第??章〜
 
 ### 第11回
