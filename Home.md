@@ -4,7 +4,7 @@
 
 最新の勉強会
 ---------
-* [Python Boot Camp in 長野](https://pyconjp.connpass.com/event/55693/)
+* [Python Boot Camp in 長野 feat.NSEG #89](https://pyconjp.connpass.com/event/55693/)
 * [[SQLアンチパターン読書会]]（随時、GEEKLAB.NAGANO）
 * [[今後の勉強会]]
 
