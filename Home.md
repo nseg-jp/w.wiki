@@ -4,7 +4,7 @@
 
 最新の勉強会
 ---------
-* [LT大会 #90](https://pyconjp.connpass.com/event/60974/)
+* [NSEG #90 LT大会](http://nseg.connpass.com/event/60974/) (2017年7月14日 at GEEKLAB.NAGANO)
 * [[SQLアンチパターン読書会]]（随時、GEEKLAB.NAGANO）
 * [[今後の勉強会]]
 
