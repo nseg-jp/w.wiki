@@ -1,5 +1,5 @@
 ### テキスト
-* Webを支える技術 Bill Karwin　著、和田 卓人、和田 省二　監訳、児島 修　訳
+* SQLアンチパターン Bill Karwin　著、和田 卓人、和田 省二　監訳、児島 修　訳
 * 参考リンク https://www.oreilly.co.jp/books/9784873115894/
 * 電子書籍 同上
 
