@@ -4,12 +4,15 @@
 
 最新の勉強会
 ---------
-* [NSEG #90 LT大会](http://nseg.connpass.com/event/60974/) (2017年7月14日 at GEEKLAB.NAGANO)
-* [[SQLアンチパターン読書会]]（随時、GEEKLAB.NAGANO）
+
+* [[オブジェクト指向設計実践ガイド読書会]]（随時、GEEKLAB.NAGANO）
 * [[今後の勉強会]]
 
 過去の勉強会
 ----------
+* [NSEG #91 もくもく会](https://nseg.connpass.com/event/64601/) (2017年8月19日 at ケイケン)
+* [[SQLアンチパターン読書会]]（随時、GEEKLAB.NAGANO）
+* [NSEG #90 LT大会](http://nseg.connpass.com/event/60974/) (2017年7月14日 at GEEKLAB.NAGANO)
 * [Python Boot Camp in 長野 feat.NSEG #89](https://pyconjp.connpass.com/event/55693/)
 * [長野ディープラーニングハンズオン #88](https://glnagano.connpass.com/event/53475/) (2017/5/20, 5/27)
 * [MySQLユーザ会会 in 長野 2017 feat.NSEG #87](https://nseg.connpass.com/event/54992/)（2017年5月13日）
