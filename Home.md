@@ -10,6 +10,7 @@
 
 過去の勉強会
 ----------
+* [NSEG #92 プログラミングのお題をやってみる](https://nseg.connpass.com/event/67001/) (2017年9月16日 at ケイケン)
 * [NSEG #91 もくもく会](https://nseg.connpass.com/event/64601/) (2017年8月19日 at ケイケン)
 * [[SQLアンチパターン読書会]]（随時、GEEKLAB.NAGANO）
 * [NSEG #90 LT大会](http://nseg.connpass.com/event/60974/) (2017年7月14日 at GEEKLAB.NAGANO)
