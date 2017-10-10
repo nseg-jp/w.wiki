@@ -5,6 +5,7 @@
 最新の勉強会
 ---------
 
+* [NSEG #93 JAWS-UG NAGANO](https://nseg.connpass.com/event/68573/) （2017年10月14日 at ケイケン）
 * [[オブジェクト指向設計実践ガイド読書会]]（随時、GEEKLAB.NAGANO）
 * [[今後の勉強会]]
 
