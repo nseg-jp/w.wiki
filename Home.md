@@ -5,12 +5,13 @@
 最新の勉強会
 ---------
 
-* [NSEG #93 JAWS-UG NAGANO](https://nseg.connpass.com/event/68573/) （2017年10月14日 at ケイケン）
+* [NSEG94 フリーテーマプレゼン大会](https://nseg.connpass.com/event/69877/)（2017年11月18日 (株)ケイケンシステム 3F 研修室）
 * [[オブジェクト指向設計実践ガイド読書会]]（随時、GEEKLAB.NAGANO）
 * [[今後の勉強会]]
 
 過去の勉強会
 ----------
+* [NSEG #93 JAWS-UG NAGANO](https://nseg.connpass.com/event/68573/) （2017年10月14日 at ケイケン）
 * [NSEG #92 プログラミングのお題をやってみる](https://nseg.connpass.com/event/67001/) (2017年9月16日 at ケイケン)
 * [NSEG #91 もくもく会](https://nseg.connpass.com/event/64601/) (2017年8月19日 at ケイケン)
 * [[SQLアンチパターン読書会]]（随時、GEEKLAB.NAGANO）
