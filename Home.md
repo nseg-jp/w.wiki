@@ -4,28 +4,17 @@
 
 最新の勉強会
 ---------
-
-* [NSEG95 ながのRubyの会 #1](https://naruby.connpass.com/event/70718/)（2017年12月2日 ギークラボながの）
+* [NSEG97 第30回フリーテーマプレゼン大会](https://nseg.connpass.com/event/77139/) (2018年2月17日 (株)ケイケンシステム 3F 会議室)
+* [「SQLアンチパターン」読書会スペシャル](https://nseg.connpass.com/event/73807/) (2018年1月17日 GEEKLAB.NAGANO)
 * [[オブジェクト指向設計実践ガイド読書会]]（随時、GEEKLAB.NAGANO）
 * [[今後の勉強会]]
 
 過去の勉強会
 ----------
-* [NSEG94 フリーテーマプレゼン大会](https://nseg.connpass.com/event/69877/)（2017年11月18日 (株)ケイケンシステム 3F 研修室）
-* [NSEG #93 JAWS-UG NAGANO](https://nseg.connpass.com/event/68573/) （2017年10月14日 at ケイケン）
-* [NSEG #92 プログラミングのお題をやってみる](https://nseg.connpass.com/event/67001/) (2017年9月16日 at ケイケン)
-* [NSEG #91 もくもく会](https://nseg.connpass.com/event/64601/) (2017年8月19日 at ケイケン)
-* [[SQLアンチパターン読書会]]（随時、GEEKLAB.NAGANO）
-* [NSEG #90 LT大会](http://nseg.connpass.com/event/60974/) (2017年7月14日 at GEEKLAB.NAGANO)
-* [Python Boot Camp in 長野 feat.NSEG #89](https://pyconjp.connpass.com/event/55693/)
-* [長野ディープラーニングハンズオン #88](https://glnagano.connpass.com/event/53475/) (2017/5/20, 5/27)
-* [MySQLユーザ会会 in 長野 2017 feat.NSEG #87](https://nseg.connpass.com/event/54992/)（2017年5月13日）
-* [オープンハードカンファレンス2017 Nagano feat.NSEG #86](http://oshwc.project2108.com/event/oshwc-2017-nagano/)（2017年4月22日）
-* [Open Data Day 2017 in GEEKLAB.NAGANO feat.NSEG #85](https://glnagano.connpass.com/event/51644/) (2017年3月4日、GEEKLAB.NAGANO)
-* NSEG #84 IT 技術者の健康 (記録なし) (2017年2月18日、もんぜんぷら座)
-* [NSEG #83 もくもく会](https://nseg.connpass.com/event/49143/) (2017年1月21日、GEEKLAB.NAGANO)
+--
 
 ### 昨年以前の勉強会
+* [[2017年の勉強会]]
 * [[2016年の勉強会]]
 * [[2015年の勉強会]]
 * [[2014年の勉強会]]
