@@ -14,7 +14,7 @@
 * [NSEG97 第30回フリーテーマプレゼン大会](https://nseg.connpass.com/event/77139/) (2018年2月17日 (株)ケイケンシステム 3F 会議室)
 * [「SQLアンチパターン」読書会スペシャル](https://nseg.connpass.com/event/73807/) (2018年1月17日 GEEKLAB.NAGANO)
 * [[オブジェクト指向設計実践ガイド読書会]]（随時、GEEKLAB.NAGANO）
---
+--------
 
 ### 昨年以前の勉強会
 * [[2017年の勉強会]]
