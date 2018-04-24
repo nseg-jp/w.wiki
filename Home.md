@@ -4,15 +4,15 @@
 
 最新の勉強会
 ---------
-* [NSEG99 OSSライセンス勉強会](https://nseg.connpass.com/event/83284/)
+* [NSEG #99 OSSライセンス勉強会](https://nseg.connpass.com/event/83284/)
 * [[Linuxのしくみ読書会]]（随時、GEEKLAB.NAGANO）
 * [[今後の勉強会]]
 
 過去の勉強会
 ----------
-* [NSEG98 みんなで Swift 復習会 GO! in 長野 – 7th′ with NSEG](https://nseg.connpass.com/event/79102/) (2018年3月17日 GEEKLAB.NAGANO)
-* [NSEG97 第30回フリーテーマプレゼン大会](https://nseg.connpass.com/event/77139/) (2018年2月17日 (株)ケイケンシステム 3F 会議室)
-* [NSEG96 「SQLアンチパターン」読書会スペシャル](https://nseg.connpass.com/event/73807/) (2018年1月17日 GEEKLAB.NAGANO)
+* [NSEG #98 みんなで Swift 復習会 GO! in 長野 – 7th′ with NSEG](https://nseg.connpass.com/event/79102/) (2018年3月17日 GEEKLAB.NAGANO)
+* [NSEG #97 第30回フリーテーマプレゼン大会](https://nseg.connpass.com/event/77139/) (2018年2月17日 (株)ケイケンシステム 3F 会議室)
+* [NSEG #96 「SQLアンチパターン」読書会スペシャル](https://nseg.connpass.com/event/73807/) (2018年1月17日 GEEKLAB.NAGANO)
 * [[オブジェクト指向設計実践ガイド読書会]]（随時、GEEKLAB.NAGANO）
 --------
 
