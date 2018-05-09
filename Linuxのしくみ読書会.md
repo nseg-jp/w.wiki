@@ -11,7 +11,7 @@
 
 ### 第4回
 * 2018.05.23 18:30〜
-* 募集ページ: https://nseg.connpass.com/event/86569/
+* 募集ページ: https://nseg.connpass.com/event/87735/
 * 第4章の98Pから
 
 ### 第3回
