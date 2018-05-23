@@ -32,11 +32,11 @@
 * [[Git勉強会]] (随時、長野市もんぜんぷら座)
 * [[長野開発オフ]] (随時、各地)
 * 読書会
-** [[データベース実践入門読書会]]（随時、GEEKLAB.NAGANO）
-** [[Webを支える技術読書会]]（随時、GEEKLAB.NAGANO）
-** [[SQLアンチパターン読書会]]（随時、GEEKLAB.NAGANO）
-** [[オブジェクト指向設計実践ガイド読書会]]（随時、GEEKLAB.NAGANO）
-** [[Linuxのしくみ読書会]]（随時、GEEKLAB.NAGANO）
+    * [[データベース実践入門読書会]]（随時、GEEKLAB.NAGANO）
+    * [[Webを支える技術読書会]]（随時、GEEKLAB.NAGANO）
+    * [[SQLアンチパターン読書会]]（随時、GEEKLAB.NAGANO）
+    * [[オブジェクト指向設計実践ガイド読書会]]（随時、GEEKLAB.NAGANO）
+    * [[Linuxのしくみ読書会]]（随時、GEEKLAB.NAGANO）
 
 運営アイディア・相談
 -----------------------------------------
