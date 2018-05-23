@@ -4,7 +4,7 @@
 
 最新の勉強会
 ---------
-* [[NSEG #100 第 31 回フリーテーマプレゼン大会]](https://nseg.connpass.com/event/86278/)
+* [NSEG #100 第 31 回フリーテーマプレゼン大会](https://nseg.connpass.com/event/86278/)
 * [[Linuxのしくみ読書会]]（随時、GEEKLAB.NAGANO）
 * [[今後の勉強会]]
 
