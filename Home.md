@@ -10,6 +10,7 @@
 
 過去の勉強会
 ----------
+* [NSEG #102 長野Python会](https://glnagano.connpass.com/event/94198/)
 * [NSEG #101 メールとコミュニケーションツール](https://nseg.connpass.com/event/89567/)
 * [[Linuxのしくみ読書会]]（随時、GEEKLAB.NAGANO）
 * [NSEG #100 第 31 回フリーテーマプレゼン大会](https://nseg.connpass.com/event/86278/)
