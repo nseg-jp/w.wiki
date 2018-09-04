@@ -4,15 +4,15 @@
 
 最新の勉強会
 ---------
-* [[NSEG #104 健康とフリーテーマ]](https://nseg.connpass.com/event/97353/)
+* [NSEG #104 健康とフリーテーマ](https://nseg.connpass.com/event/97353/)
 * [[「体系的に学ぶ 安全なWebアプリケーションの作り方 第2版」読書会]]（随時、GEEKLAB.NAGANO）
-* [[長野ディープラーニング同好会 #1]](https://nseg.connpass.com/event/99909/)
+* [長野ディープラーニング同好会 #1](https://nseg.connpass.com/event/99909/)
 
 * [[今後の勉強会]]
 
 過去の勉強会
 ----------
-* [[NSEG #103 もくもく会]](https://nseg.connpass.com/event/98526/)
+* [NSEG #103 もくもく会](https://nseg.connpass.com/event/98526/)
 * [NSEG #102 長野Python会](https://glnagano.connpass.com/event/94198/)
 * [NSEG #101 メールとコミュニケーションツール](https://nseg.connpass.com/event/89567/)
 * [[Linuxのしくみ読書会]]（随時、GEEKLAB.NAGANO）
