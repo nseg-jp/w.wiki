@@ -4,14 +4,15 @@
 
 最新の勉強会
 ---------
-* [[NSEG #103 もくもく会]]
-* [[NSEG #104 健康とフリーテーマ]]
+* [[NSEG #104 健康とフリーテーマ]](https://nseg.connpass.com/event/97353/)
 * [[「体系的に学ぶ 安全なWebアプリケーションの作り方 第2版」読書会]]（随時、GEEKLAB.NAGANO）
+* [[長野ディープラーニング同好会 #1]](https://nseg.connpass.com/event/99909/)
 
 * [[今後の勉強会]]
 
 過去の勉強会
 ----------
+* [[NSEG #103 もくもく会]](https://nseg.connpass.com/event/98526/)
 * [NSEG #102 長野Python会](https://glnagano.connpass.com/event/94198/)
 * [NSEG #101 メールとコミュニケーションツール](https://nseg.connpass.com/event/89567/)
 * [[Linuxのしくみ読書会]]（随時、GEEKLAB.NAGANO）
@@ -35,15 +36,16 @@
 
 平日夜の部
 ---------
-* [[Git勉強会]] (随時、長野市もんぜんぷら座)
-* [[長野開発オフ]] (随時、各地)
-* [[長野ディープラーニングハンズオン準備勉強会]] (2016年11月8日～2017年2月28日 GEEKLAB.NAGANO)
 * 読書会
     * [[データベース実践入門読書会]]（随時、GEEKLAB.NAGANO）
     * [[Webを支える技術読書会]]（随時、GEEKLAB.NAGANO）
     * [[SQLアンチパターン読書会]]（随時、GEEKLAB.NAGANO）
     * [[オブジェクト指向設計実践ガイド読書会]]（随時、GEEKLAB.NAGANO）
     * [[Linuxのしくみ読書会]]（随時、GEEKLAB.NAGANO）
+* [[長野ディープラーニング同好会]] (隔週木曜 GEEKLAB.NAGANO)
+* [[長野開発オフ]] (随時、各地)
+* [[Git勉強会]] (随時、長野市もんぜんぷら座)
+* [[長野ディープラーニングハンズオン準備勉強会]] (2016年11月8日～2017年2月28日 GEEKLAB.NAGANO)
 
 運営アイディア・相談
 -----------------------------------------
