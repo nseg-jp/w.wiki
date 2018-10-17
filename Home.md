@@ -4,7 +4,7 @@
 
 最新の勉強会
 ---------
-* [[「体系的に学ぶ 安全なWebアプリケーションの作り方 第2版」読書会]]（随時、GEEKLAB.NAGANO）
+* [[「体系的に学ぶ 安全なWebアプリケーションの作り方 第2版」読書会]] （随時、GEEKLAB.NAGANO）
 * [長野ディープラーニング同好会 #4](https://nseg.connpass.com/event/104854/)
 
 * [[今後の勉強会]]
@@ -18,7 +18,7 @@
 * [NSEG #103 もくもく会](https://nseg.connpass.com/event/98526/)
 * [NSEG #102 長野Python会](https://glnagano.connpass.com/event/94198/)
 * [NSEG #101 メールとコミュニケーションツール](https://nseg.connpass.com/event/89567/)
-* [[Linuxのしくみ読書会]]（随時、GEEKLAB.NAGANO）
+* [[Linuxのしくみ読書会]] （随時、GEEKLAB.NAGANO）
 * [NSEG #100 第 31 回フリーテーマプレゼン大会](https://nseg.connpass.com/event/86278/)
 * [NSEG #99 OSSライセンス勉強会](https://nseg.connpass.com/event/83284/)
 * [NSEG #98 みんなで Swift 復習会 GO! in 長野 – 7th′ with NSEG](https://nseg.connpass.com/event/79102/) (2018年3月17日 GEEKLAB.NAGANO)
@@ -40,11 +40,12 @@
 平日夜の部
 ---------
 * 読書会
-    * [[データベース実践入門読書会]]（随時、GEEKLAB.NAGANO）
-    * [[Webを支える技術読書会]]（随時、GEEKLAB.NAGANO）
-    * [[SQLアンチパターン読書会]]（随時、GEEKLAB.NAGANO）
-    * [[オブジェクト指向設計実践ガイド読書会]]（随時、GEEKLAB.NAGANO）
-    * [[Linuxのしくみ読書会]]（随時、GEEKLAB.NAGANO）
+    * [[データベース実践入門読書会]] （随時、GEEKLAB.NAGANO）
+    * [[Webを支える技術読書会]] （随時、GEEKLAB.NAGANO）
+    * [[SQLアンチパターン読書会]] （随時、GEEKLAB.NAGANO）
+    * [[オブジェクト指向設計実践ガイド読書会]] （随時、GEEKLAB.NAGANO）
+    * [[Linuxのしくみ読書会]] （随時、GEEKLAB.NAGANO）
+    * [[「体系的に学ぶ 安全なWebアプリケーションの作り方 第2版」読書会]] (随時、GEEKLAB.NAGANO)
 * [[長野ディープラーニング同好会]] (隔週木曜 GEEKLAB.NAGANO)
 * [[長野開発オフ]] (随時、各地)
 * [[Git勉強会]] (随時、長野市もんぜんぷら座)
