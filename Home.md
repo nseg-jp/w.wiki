@@ -5,12 +5,13 @@
 最新の勉強会
 ---------
 * [[「体系的に学ぶ 安全なWebアプリケーションの作り方 第2版」読書会]] （随時、GEEKLAB.NAGANO）
-* [長野ディープラーニング同好会 #6](https://nseg.connpass.com/event/109608/)
+* [長野ディープラーニング同好会 #7](https://nseg.connpass.com/event/111342/)
 
 * [[今後の勉強会]]
 
 過去の勉強会
 ----------
+* [長野ディープラーニング同好会 #6](https://nseg.connpass.com/event/109608/)
 * [長野ディープラーニング同好会 #5](https://nseg.connpass.com/event/107619/)
 * [長野ディープラーニング同好会 #4](https://nseg.connpass.com/event/104854/)
 * [長野ディープラーニング同好会 #3](https://nseg.connpass.com/event/103901/)
