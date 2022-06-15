@@ -4,6 +4,7 @@
 
 最新の勉強会
 ---------
+* [NSEG 22/06 フリープレゼン会](https://connpass.com/event/251366/)
 * [NSEG 19/08 フリープレゼン会](https://nseg.connpass.com/event/137031/)
 
 * [[今後の勉強会]]
